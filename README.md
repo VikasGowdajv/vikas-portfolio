@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vikas Gowda JV — Portfolio
 
 A clean, modular React + Vite + Tailwind CSS portfolio website for **Vikas Gowda JV** (Aspiring DevOps Engineer | Cloud Enthusiast).
@@ -50,3 +51,6 @@ npm run preview
 ## Profile Photo
 
 Place your profile image in `public/1BI24MC162.jpg.jpeg` (or update `profileImage` in `src/data/portfolioData.js`). If no image is found, the About section displays initials and allows clicking to preview a local photo.
+=======
+# vikas-portfolio
+>>>>>>> a3a9ffb7c41df50aefe6161c74f43a771aef137d
